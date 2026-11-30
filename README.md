@@ -8,8 +8,9 @@ Proyek analisis dan prediksi jumlah **views** siaran turnamen Valorant di YouTub
    - Mengambil metadata livestream dari 5 channel resmi VCT (`@ValorantEsports`, `@VCTPacific`, `@valorant_americas`, `@vctemea`, `@VALORANTEsportsCN`) menggunakan **YouTube Data API v3**.
    - Menyimpan waktu mulai siaran (`actualStartTime` / `scheduledStartTime` / `publishedAt`) dalam UTC untuk analisis hari dan jam tayang.
    - Menyimpan output ke Google Drive: `MyDrive/Polines/Polines Semester 5/Data Mining/Valorant Prediction/data/raw/raw_youtube_vct_valorant.csv`.
-2. **Tahap 2 — Preprocessing, Modeling & Rekomendasi Jadwal:** *(Tahap berikutnya)* `02_preprocess_modeling_schedule.ipynb`
-   - Membaca raw CSV dari Google Drive, membersihkan & menerjemahkan judul, mengekstrak fitur waktu (hari, jam, zona waktu, cyclical encoding), melatih model prediksi, dan mencari kombinasi **hari & jam terbaik**.
+2. **Tahap 2 — Preprocessing, Modeling & Rekomendasi Jadwal:** [`02_preprocess_modeling_schedule.ipynb`](https://colab.research.google.com/github/va11h411a/Data_mining_lecture/blob/main/02_preprocess_modeling_schedule.ipynb)
+   - Membaca raw CSV dari Google Drive, membersihkan & menerjemahkan judul, mengekstrak fitur waktu per region (`REGION_TZ_MAP`) dan WIB (`Asia/Jakarta`), membandingkan beragam model ML + ensemble (`VotingRegressor`, `StackingRegressor`, `WeightedBlendRegressor`), dan mencari kombinasi **hari & jam terbaik per region**.
+   - Menyimpan output ke Google Drive: `data/processed/vct_preprocessed.csv`, `artifacts/best_view_predictor.joblib`, dan `artifacts/schedule_recommendations.csv`.
 
 > Notebook praktikum awal tetap tersimpan di `Praktikum_Analisis_Data_Video.ipynb` sebagai referensi.
 
