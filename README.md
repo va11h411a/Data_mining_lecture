@@ -7,7 +7,7 @@ Proyek analisis dan prediksi jumlah **views** siaran turnamen Valorant di YouTub
 1. **Tahap 1 — Data Mining:** [`01_youtube_mining.ipynb`](https://colab.research.google.com/github/va11h411a/Data_mining_lecture/blob/main/01_youtube_mining.ipynb)
    - Mengambil metadata livestream dari 5 channel resmi VCT (`@ValorantEsports`, `@VCTPacific`, `@valorant_americas`, `@vctemea`, `@VALORANTEsportsCN`) menggunakan **YouTube Data API v3**.
    - Menyimpan waktu mulai siaran (`actualStartTime` / `scheduledStartTime` / `publishedAt`) dalam UTC untuk analisis hari dan jam tayang.
-   - Menyimpan output ke Google Drive: `MyDrive/Polines/Semester 5/Data Mining/valorant Preddiction/data/raw/raw_youtube_vct_valorant.csv`.
+   - Menyimpan output ke Google Drive: `MyDrive/Polines/Polines Semester 5/Data Mining/Valorant Prediction/data/raw/raw_youtube_vct_valorant.csv`.
 2. **Tahap 2 — Preprocessing, Modeling & Rekomendasi Jadwal:** *(Tahap berikutnya)* `02_preprocess_modeling_schedule.ipynb`
    - Membaca raw CSV dari Google Drive, membersihkan & menerjemahkan judul, mengekstrak fitur waktu (hari, jam, zona waktu, cyclical encoding), melatih model prediksi, dan mencari kombinasi **hari & jam terbaik**.
 
