@@ -1,0 +1,29 @@
+# Data & Artifacts (disimpan di Google Drive, bukan di GitHub)
+data/
+artifacts/
+models/
+*.csv
+*.parquet
+*.xlsx
+*.joblib
+*.pkl
+
+# Kredensial & Rahasia
+.env
+.env.*
+*cookies*.txt
+*secret*.json
+*api_key*
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
